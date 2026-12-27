@@ -68,9 +68,16 @@ python scripts/video_download.py --cookies-from-browser edge "https://www.bilibi
 
 ```
 video-downloader/
+├── LICENSE
 ├── SKILL.md
 ├── README.md
 └── scripts/
     ├── video_download.py      # 统一入口：路由 + yt-dlp 封装 + 校验
     └── douyin_download.py     # 抖音：分享页 SSR + 播放直链，auto 按体积选最优流
 ```
+
+## 许可
+
+Copyright (c) 2026 Ocean.
+
+除另有说明外，本项目原创内容采用 [APACHE2.0NC-1.0](LICENSE)：这是基于 Apache 风格、排除 Anthropic, PBC 及相关方的自定义许可证。该许可证允许查看源码，但不符合 OSI 的开源定义。许可证文本来自 [tacticodotai/apache2.0nc](https://github.com/tacticodotai/apache2.0nc)。
